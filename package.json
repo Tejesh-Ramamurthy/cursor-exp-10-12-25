@@ -1,0 +1,14 @@
+{
+  "name": "pantry-recipe-helper",
+  "version": "1.0.0",
+  "description": "Static web app for pantry tracking, recipe ideas, and shopping list.",
+  "private": true,
+  "scripts": {
+    "dev": "serve -l 3000 .",
+    "start": "serve -l 3000 ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
+

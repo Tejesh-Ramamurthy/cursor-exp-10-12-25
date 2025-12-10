@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pantry Recipe Helper</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Pantry Recipe Helper</h1>
+      <p class="tagline">Turn what you have into dinner, track the rest.</p>
+    </div>
+    <div class="actions">
+      <button id="reset-data" type="button">Reset Demo Data</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section id="section-chat" class="card chat-card">
+      <div class="card-header">
+        <div>
+          <h2>Recipe Generator</h2>
+          <p class="muted">Chat about ingredients and get ideas.</p>
+        </div>
+      </div>
+      <div id="chat-window" class="chat-window"></div>
+      <div class="chat-input">
+        <textarea id="chat-text" rows="3" placeholder="Tell me what's in your fridge or pantry..."></textarea>
+        <div class="chat-actions">
+          <button id="use-pantry" type="button">Use Pantry Items</button>
+          <button id="send-chat" type="button">Generate</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="section-pantry" class="card pantry-card">
+      <div class="card-header">
+        <div>
+          <h2>Pantry</h2>
+          <p class="muted">Track what you have and how much is left.</p>
+        </div>
+        <div class="input-inline">
+          <input id="pantry-name" type="text" placeholder="Item name">
+          <input id="pantry-qty" type="number" min="0" step="0.5" placeholder="Qty">
+          <button id="add-pantry" type="button">Add</button>
+        </div>
+      </div>
+      <ul id="pantry-list" class="list"></ul>
+      <div class="suggestions">
+        <h3>Low / Empty (add to shopping?)</h3>
+        <div id="pantry-suggestions" class="chip-row"></div>
+      </div>
+    </section>
+
+    <section id="section-shopping" class="card shopping-card">
+      <div class="card-header">
+        <div>
+          <h2>Shopping List</h2>
+          <p class="muted">Quick checklist for next store run.</p>
+        </div>
+        <div class="input-inline">
+          <input id="shop-text" type="text" placeholder="Add an item">
+          <button id="add-shop" type="button">Add</button>
+        </div>
+      </div>
+      <ul id="shopping-list" class="list checklist"></ul>
+      <div class="shopping-actions">
+        <button id="clear-checked" type="button">Remove Checked</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-target="section-chat">Recipes</button>
+    <button class="nav-btn" data-target="section-pantry">Pantry</button>
+    <button class="nav-btn" data-target="section-shopping">Shop</button>
+  </nav>
+
+  <footer class="footer">
+    <p>All client-side; data is stored in your browser.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
